@@ -93,39 +93,6 @@ The server runs at:
 
 http://localhost:3000
 
-## API Endpoints
-
-### 1. Create a Short URL
-
-POST /api/urls
-
-Request body:
-
-```json
-{
-  "originalUrl": "https://www.google.com"
-}
-```
-
-Returns the generated short URL.
-
-### 2. Redirect to Original URL
-
-GET /:shortCode
-
-Redirects the user to the original URL using HTTP 302.
-
-### 3. Get URL Statistics
-
-GET /api/urls/:shortCode/stats
-
-Returns the original URL, short code, click count and creation timestamp.
-
-### 4. Health Check
-
-GET /health
-
-Checks whether the API is running.
 
 ## Database Design
 
